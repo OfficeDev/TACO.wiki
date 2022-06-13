@@ -1,1 +1,0 @@
-In this part of the Wiki you will see an overview of questions we received and the answers to those questions. So if you have a question about the app review this page before asking the question.
