@@ -14,6 +14,6 @@ In this part you will find the steps required to deploy the application. As with
 This part will focus on the different parts of the Auto Attendant and Call Queue Management app and how you can configure them.
 
 4. FAQ
-This part will continiously be expanded and will contains answers to questions we receive about the tool.
+This part will continuously be expanded and will contains answers to questions we receive about the tool. If you have a question about the app this is a good starting point to review before asking the question.
 
 If you have feedback about how we can improve our documentation don't hesitate to let us know.
