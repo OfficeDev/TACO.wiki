@@ -1,9 +1,9 @@
-Welcome to the AAandCQManagementApp wiki!
-In this Wiki you will find all the information available for the Auto Attendant and Call Queue Management app.
+Welcome to the TACO wiki!
+In this Wiki you will find all the information available for the Teams AA/CQ Orchestrator App.
 The Wiki is divided in the following sections:
 
 1. Solution overview
-This part of the Wiki will explain the high level architecture of the Auto Attendant and Call Queue Management app.
+This part of the Wiki will explain the high level architecture of the Teams AA/CQ Orchestrator App.
 It does include graphical representations to get an easy overview of the different components of the app as well as how they are connected together.
 
 2. Deployment
@@ -11,7 +11,7 @@ In this part you will find the steps required to deploy the application. As with
 
 
 3. Configuration
-This part will focus on the different parts of the Auto Attendant and Call Queue Management app and how you can configure them.
+This part will focus on the different parts of the Teams AA/CQ Orchestrator App and how you can configure them.
 
 4. FAQ
 This part will continuously be expanded and will contains answers to questions we receive about the tool. If you have a question about the app this is a good starting point to review before asking the question.
