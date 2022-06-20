@@ -1,4 +1,4 @@
-Welcome to the TACO wiki!
+Welcome to the Teams AA/CQ Orchestrator (TACO) wiki!
 In this Wiki you will find all the information available for the Teams AA/CQ Orchestrator App.
 The Wiki is divided in the following sections:
 
